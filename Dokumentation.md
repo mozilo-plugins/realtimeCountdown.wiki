@@ -10,7 +10,7 @@ Folgende Vorraussetzungen sind für das realtimeCountdown Plugin notwendig:
 - Aktiviertes Javascript im Browser
 
 ## Download
-[realtimeCountdown-master.zip](https://github.com/devmount-mozilo/realtimeCountdown/archive/master.zip) [~91 KB]
+[realtimeCountdown-master.zip](https://github.com/devmount-mozilo/realtimeCountdown/archive/master.zip) [~31 KB]
 
 ## Installation
 
