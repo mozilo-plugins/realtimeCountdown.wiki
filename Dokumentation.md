@@ -1,5 +1,5 @@
 # realtimeCountdown
-Das Dateiinformations-Plugin für moziloCMS
+Das Echtzeit-Countdown Plugin für moziloCMS
 
 ## Funktionalität
 Das realtimeCountdown Plugin generiert einen Countdown, der in Echtzeit zählt.
